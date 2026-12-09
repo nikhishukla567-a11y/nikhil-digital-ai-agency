@@ -81,3 +81,55 @@ window.addEventListener("click", function (e) {
     closeUPIPayment();
   }
 });
+
+document.addEventListener("DOMContentLoaded", function () {
+  const paidCheckbox = document.getElementById("qrPaymentDoneCheckbox");
+  const directLink = document.getElementById("notesDirectLink");
+  const downloadBtn = document.getElementById("notesDownloadActionBtn");
+  const statusNote = document.getElementById("pdfStatusNote");
+
+  const PDF_URL = "https://nikhishukla567-a11y.github.io/nikhil-digital-ai-agency/All-Computer-Notes.pdf";
+
+  function updatePdfAccess(isUnlocked) {
+    const controls = [directLink, downloadBtn];
+
+    controls.forEach(function (el) {
+      if (!el) return;
+      if (isUnlocked) {
+        el.classList.remove("is-locked");
+        el.removeAttribute("aria-disabled");
+        el.setAttribute("href", PDF_URL);
+      } else {
+        el.classList.add("is-locked");
+        el.setAttribute("aria-disabled", "true");
+        el.removeAttribute("href");
+      }
+    });
+
+    if (statusNote) {
+      statusNote.textContent = isUnlocked
+        ? "Active: Ab aap PDF Link open kar sakte hain ya Download PDF button se file download kar sakte hain."
+        : "Locked: QR payment ke baad upar checkbox tick karein, tab Link aur Download Button active honge.";
+    }
+  }
+
+  // Page load hote hi link aur download button locked rakhein
+  updatePdfAccess(false);
+
+  if (paidCheckbox) {
+    paidCheckbox.addEventListener("change", function () {
+      updatePdfAccess(paidCheckbox.checked);
+    });
+  }
+
+  // Extra safety: agar kisi tarah locked state mein click event aaye to rok dein
+  [directLink, downloadBtn].forEach(function (el) {
+    if (!el) return;
+    el.addEventListener("click", function (event) {
+      if (!paidCheckbox || !paidCheckbox.checked) {
+        event.preventDefault();
+        updatePdfAccess(false);
+      }
+    });
+  });
+});
