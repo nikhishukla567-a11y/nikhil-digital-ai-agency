@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nikhil Shukla | Digital & AI Setup Agency</title>
+  <!-- CSS file ko jodne ke liye -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo">Nikhil Shukla <span>| Digital & AI Setup Agency</span></div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#youtube">YouTube</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Apne Local Business ko Online aur Ready Banayein</h1>
+    <p>MS Excel, HTML & CSS, JavaScript, Power BI aur MS Word ke easy step-by-step tutorials ke saath tech skills seekhein.</p>
+    <button class="btn-whatsapp" onclick="bookService('General Inquiry')">WhatsApp par Baat Karein</button>
+  </section>
+
+  <!-- Services & Rates Section -->
+  <section id="services" class="container">
+    <h2>Hamari Services & Rates</h2>
+    <div class="grid">
+      
+      <div class="card">
+        <h3>Google sheet & Google form</h3>
+        <p class="price">₹199</p>
+        <p>Google Forms se online data collect karna aur Google Sheets ke smart formulas aur dashboards ki madad se apne kaam ko automate karna seekhein—ekdum easy aur step-by-step tareeke se.</p>
+        <button type="button" class="btn-card" onclick="openUPIPayment('Google sheet & Google form', 199)">Book Karein</button>
+      </div>
+
+      <div class="card">
+        <h3>All Compters Notes & PDF are Available</h3>
+        <p class="price">₹99</p>
+        <p>All Computer Notes are Available! Yahan aapko Excel, HTML, CSS, JavaScript, Power BI aur MS Word ke easy aur well-organized notes milenge, jo students aur beginners ke liye revision aur practice ko bahut aasan banate hain.</p>
+        <button type="button" class="btn-card" onclick="openUPIPayment('All Compters Notes are Available', 99)">Book Karein</button>
+      </div>
+
+      
+
+<!-- UPI Payment Popup Modal -->
+  <div id="upiModal" class="upi-modal">
+    <div class="upi-box">
+      <span class="upi-close" onclick="closeUPIPayment()">&times;</span>
+      <h3 id="upiServiceTitle">Service</h3>
+      <p class="upi-amount" id="upiAmountText">₹199</p>
+      <p class="upi-sub">GPay, PhonePe, Paytm ya kisi bhi UPI App se payment karein:</p>
+
+      <!-- Auto-generated QR Code Image -->
+      <img id="upiQrImg" src="" alt="UPI QR Code" class="upi-qr">
+
+      <!-- QR Code + Download PDF & Notes Link Box -->
+    <div class="upi-qr-card">
+      
+      <a id="notesPdfLink" href="all-computer-notes.pdf" download="All-Computer-Notes.pdf" class="upi-pdf-link" style="display: none;">
+        Download PDF &amp; Notes
+      </a>
+    </div>
+    
+      <!-- UPI ID + Copy Button -->
+      <div class="upi-id-row">
+        <span id="upiIdDisplay">nikhilshukla@upi</span>
+        <button type="button" class="upi-copy-btn" onclick="copyUpiId()">Copy</button>
+      </div>
+
+      <!-- Mobile UPI App Direct Open Button -->
+      <a id="upiAppLink" href="#" class="upi-pay-btn">Pay Now via UPI App</a>
+
+      <!-- WhatsApp Screenshot Button -->
+      <button type="button" class="upi-wa-btn" onclick="sendPaymentProof()">
+        Payment ke baad Screenshot WhatsApp Karein
+      </button>
+    </div>
+  </div>
+    </div>
+  </section>
+
+
+  <!-- YouTube Channel Section -->
+  <section id="youtube" class="youtube-box">
+    <h2>Nikhil tech skill (YouTube Channel)</h2>
+    <p>Zero se Pro tak—bina kisi boring theory ke! Excel, HTML & CSS, JavaScript, Power BI aur MS Word ke practical, step-by-step tutorials ke saath apni tech skills ko boost karein aur career mein aage badhein.</p>
+    <a href="https://www.youtube.com/@NikhilTechTutorials" target="_blank" class="btn-yt">Videos Dekhein</a>
+  </section>
+
+  <!-- Direct UPI Payment Popup Modal -->
+<div id="paymentModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closePayment()">&times;</span>
+    <h3 id="payTitle">Service Name</h3>
+    <p class="price" id="payAmount">₹199</p>
+
+    <p class="pay-note">
+      Neeche di gayi UPI ID par payment karein ya mobile par UPI app se pay karein:
+    </p>
+
+    <div class="upi-box">
+      <strong id="upiText">nikhilshukla@upi</strong>
+      <button type="button" class="copy-btn" onclick="copyUPI()">Copy</button>
+    </div>
+
+    <!-- Mobile par GPay / PhonePe / Paytm kholne ke liye -->
+    <a id="upiPayBtn" href="#" class="btn-whatsapp">Pay Now via UPI App</a>
+
+    <!-- Payment ke baad WhatsApp par screenshot bhejne ke liye -->
+    <button type="button" class="btn-screenshot" onclick="sendScreenshot()">
+      Payment Screenshot WhatsApp Par Bhejein
+    </button>
+  </div>
+</div>
+  <!-- Footer / Contact -->
+  <footer id="contact">
+    <p>© 2026 Nikhil Shukla | Digital & AI Setup Agency. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <button class="floating-wa" onclick="bookService('Website Visit')">💬 WhatsApp</button>
+
+  <!-- JavaScript file ko jodne ke liye -->
+  <script src="script.js"></script>
+</body>
+</html>

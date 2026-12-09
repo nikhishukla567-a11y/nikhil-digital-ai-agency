@@ -1,0 +1,438 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f7f6;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #0f172a;
+  color: #fff;
+  padding: 15px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #38bdf8;
+  font-weight: normal;
+  font-size: 14px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* Hero Section */
+.hero {
+  background-color: #1e293b;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 25px;
+  color: #cbd5e1;
+}
+
+/* Buttons */
+.btn-whatsapp, .btn-card, .btn-yt {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-whatsapp {
+  background-color: #25d366;
+  color: #fff;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebe5d;
+}
+
+/* Services Container */
+.container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.container h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #0f172a;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #0284c7;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.btn-card {
+  background-color: #0f172a;
+  color: #fff;
+  width: 100%;
+}
+
+.btn-card:hover {
+  background-color: #38bdf8;
+  color: #0f172a;
+}
+
+/* YouTube Section */
+.youtube-box {
+  background-color: #fff;
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 40px 20px;
+  text-align: center;
+  border-radius: 10px;
+  border-left: 6px solid #ff0000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.youtube-box h2 {
+  margin-bottom: 10px;
+}
+
+.youtube-box p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.btn-yt {
+  background-color: #ff0000;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  background-color: #0f172a;
+  color: #94a3b8;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+/* Floating WhatsApp Button */
+.floating-wa {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  color: #fff;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+/* Payment Popup Design */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+/* Payment Popup Overlay */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 15px;
+}
+
+.modal-content {
+  background: #ffffff;
+  padding: 28px 22px;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+  font-size: 26px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #475569;
+}
+
+.close-btn:hover {
+  color: #0f172a;
+}
+
+.pay-note {
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 14px;
+}
+
+.upi-box {
+  background: #f1f5f9;
+  border: 1px dashed #0284c7;
+  padding: 10px 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.copy-btn {
+  background: #0284c7;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.copy-btn:hover {
+  background: #0369a1;
+}
+
+.modal-content .btn-whatsapp {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.btn-screenshot {
+  width: 100%;
+  padding: 11px 16px;
+  background-color: #0f172a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-screenshot:hover {
+  background-color: #1e293b;
+}
+/* UPI Payment Popup */
+.upi-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.72);
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  z-index: 9999;
+}
+
+.upi-box {
+  background: #ffffff;
+  color: #0f172a;
+  width: 100%;
+  max-width: 390px;
+  padding: 24px 20px;
+  border-radius: 12px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.upi-close {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #475569;
+  cursor: pointer;
+}
+
+.upi-close:hover {
+  color: #0f172a;
+}
+
+.upi-amount {
+  font-size: 26px;
+  font-weight: bold;
+  color: #0284c7;
+  margin: 6px 0;
+}
+
+.upi-sub {
+  font-size: 13px;
+  color: #475569;
+  margin-bottom: 12px;
+}
+
+.upi-qr {
+  width: 170px;
+  height: 170px;
+  margin: 0 auto 14px;
+  display: block;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 6px;
+  background: #fff;
+}
+
+.upi-id-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1f5f9;
+  border: 1px dashed #0284c7;
+  padding: 9px 12px;
+  border-radius: 8px;
+  margin-bottom: 14px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.upi-copy-btn {
+  background: #0284c7;
+  color: #fff;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.upi-pay-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #25d366;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.upi-pay-btn:hover {
+  background: #1ebe5d;
+}
+
+.upi-wa-btn {
+  width: 100%;
+  padding: 11px;
+  background: #0f172a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.upi-wa-btn:hover {
+  background: #1e293b;
+}
