@@ -38,11 +38,49 @@
         <button type="button" class="btn-card" onclick="openUPIPayment('Google sheet & Google form', 199)">Book Karein</button>
       </div>
 
-      <div class="card">
-        <h3>All Compters Notes & PDF are Available</h3>
-        <p class="price">₹99</p>
-        <p>All Computer Notes are Available! Yahan aapko Excel, HTML, CSS, JavaScript, Power BI aur MS Word ke easy aur well-organized notes milenge, jo students aur beginners ke liye revision aur practice ko bahut aasan banate hain.</p>
-        <button type="button" class="btn-card" onclick="openUPIPayment('All Compters Notes are Available', 99)">Book Karein</button>
+              <div class="card">
+  <h3>All Compters Notes &amp; PDF are Available</h3>
+  <p class="price">₹99</p>
+  <p>All Computer Notes are Available! Yahan aapko Excel, HTML, CSS, JavaScript, Power BI aur MS Word...</p>
+  <button type="button" class="btn-card" onclick="openUPIPayment('All Computer Notes & PDF', 99)">Book Karein</button>
+
+  <!-- YAHAN PASTE KAREIN: QR payment confirmation ke baad active hone wala Link + Download Button -->
+  <div id="computer-pdf-unlock-box" class="pdf-unlock-card">
+    <h4 class="pdf-unlock-title">All Computer Notes PDF Access</h4>
+
+    <label class="pdf-confirm-check">
+      <input type="checkbox" id="qrPaymentDoneCheckbox">
+      <span>Maine QR scan karke ₹99 payment kar diya hai</span>
+    </label>
+
+    <div class="pdf-actions-row">
+      <a
+        id="notesDirectLink"
+        class="notes-link-anchor is-locked"
+        href="https://nikhishukla567-a11y.github.io/nikhil-digital-ai-agency/All-Computer-Notes.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-disabled="true"
+      >
+        PDF Link Open Karein
+      </a>
+
+      <a
+        id="notesDownloadActionBtn"
+        class="notes-download-btn is-locked"
+        href="https://nikhishukla567-a11y.github.io/nikhil-digital-ai-agency/All-Computer-Notes.pdf"
+        download="All-Computer-Notes.pdf"
+        aria-disabled="true"
+      >
+        Download PDF
+      </a>
+    </div>
+
+    <p id="pdfStatusNote" class="pdf-status-note">
+      Locked: QR payment ke baad upar checkbox tick karein, tab Link aur Download Button active honge.
+    </p>
+  </div>
+</div>
       </div>
 
       
