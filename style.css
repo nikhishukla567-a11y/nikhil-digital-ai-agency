@@ -436,3 +436,84 @@ footer {
 .upi-wa-btn:hover {
   background: #1e293b;
 }
+
+.pdf-unlock-card {
+  margin-top: 14px;
+  padding: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background-color: #f9fafb;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.pdf-unlock-title {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.pdf-confirm-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #1f2937;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.pdf-confirm-check input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.pdf-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.notes-link-anchor,
+.notes-download-btn {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.notes-link-anchor {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+.notes-download-btn {
+  background-color: #16a34a;
+  color: #ffffff;
+}
+
+/* Payment confirm hone se pehle dono inactive/locked */
+.is-locked {
+  background-color: #9ca3af !important;
+  color: #f3f4f6 !important;
+  opacity: 0.65;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.pdf-status-note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  line-height: 1.35;
+  color: #4b5563;
+}
