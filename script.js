@@ -88,7 +88,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const downloadBtn = document.getElementById("notesDownloadActionBtn");
   const statusNote = document.getElementById("pdfStatusNote");
 
-  const PDF_URL = "https://drive.google.com/file/d/1S4_EHXFzHrXj23AsynKKq1qtGPCf4WJI/view?usp=drivesdk"
+  const PDF_URL = "https://drive.google.com/file/d/1S4_EHXFzHrXj23AsynKKq1qtGPCf4WJI/view?usp=drivesdk";
 
   function updatePdfAccess(isUnlocked) {
     const controls = [directLink, downloadBtn];
