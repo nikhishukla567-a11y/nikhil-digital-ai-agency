@@ -88,7 +88,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const downloadBtn = document.getElementById("notesDownloadActionBtn");
   const statusNote = document.getElementById("pdfStatusNote");
 
-  const PDF_URL = "https://nikhishukla567-a11y.github.io/nikhil-digital-ai-agency/All-Computer-Notes.pdf";
+  const PDF_URL = "https://drive.google.com/file/d/1S4_EHXFzHrXj23AsynKKq1qtGPCf4WJI/view?usp=drivesdk"
 
   function updatePdfAccess(isUnlocked) {
     const controls = [directLink, downloadBtn];
