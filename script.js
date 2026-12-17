@@ -150,7 +150,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Yahan apni Google Drive File IDs dalein
   const EXCEL_FILE_ID = "1S4_EHXFzHrXj23AsynKKq1qtGPCf4WJI";
-  const WORD_FILE_ID = "APNI_MS_WORD_PDF_FILE_ID_YAHAN_DALEIN";
+  const WORD_FILE_ID = "https://drive.google.com/file/d/10GCNeHNHDbnbPYV0x9KXvZIgxAUJQm-h/view?usp=drivesdk";
 
   const excelOpenUrl = `https://drive.google.com/file/d/${EXCEL_FILE_ID}/view?usp=sharing`;
   const excelDownloadUrl = `https://drive.google.com/uc?export=download&id=${EXCEL_FILE_ID}`;
