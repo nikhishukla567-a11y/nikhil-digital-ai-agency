@@ -90,6 +90,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Yahan apna asli Google Drive view/share link daalein
   const PDF_URL = "https://drive.google.com/file/d/1S4_EHXFzHrXj23AsynKKq1qtGPCf4WJI/view?usp=drivesdk"
+  const PDF_URL = "https://drive.google.com/file/d/10GCNeHNHDbnbPYV0x9KXvZIgxAUJQm-h/view?usp=drivesdk";
+
   
   function updatePdfAccess(isUnlocked) {
     const controls = [directLink, downloadBtn];
@@ -199,19 +201,7 @@ document.addEventListener("DOMContentLoaded", function () {
 document.addEventListener("DOMContentLoaded", function () {
   const paidCheckbox = document.getElementById("qrPaymentDoneCheckbox");
 
-  // MS-Excel Buttons
-  const excelOpenBtn = document.getElementById("notesDirectLink");
-  const excelDownloadBtn = document.getElementById("notesDownloadActionBtn");
-
-  // MS-Word Buttons
-  const wordOpenBtn = document.getElementById("wordDirectLink");
-  const wordDownloadBtn = document.getElementById("wordDownloadActionBtn");
-
   const statusNote = document.getElementById("pdfStatusNote");
-
-  // Yahan apni Google Drive File IDs dalein
-  const EXCEL_FILE_ID = "1S4_EHXFzHrXj23AsynKKq1qtGPCf4WJI";
-  const WORD_FILE_ID = "https://drive.google.com/file/d/10GCNeHNHDbnbPYV0x9KXvZIgxAUJQm-h/view?usp=drivesdk";
 
   const excelOpenUrl = `https://drive.google.com/file/d/${EXCEL_FILE_ID}/view?usp=sharing`;
   const excelDownloadUrl = `https://drive.google.com/uc?export=download&id=${EXCEL_FILE_ID}`;
