@@ -149,7 +149,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const statusNote = document.getElementById("pdfStatusNote");
 
   // Yahan apni Google Drive File IDs dalein
-  const EXCEL_FILE_ID = "1S4_EHXFzHrXj23AsynKKq1qtGPCf4WJI";
+  const EXCEL_FILE_ID = "https://drive.google.com/file/d/1S4_EHXFzHrXj23AsynKKq1qtGPCf4WJI/view?usp=drivesdk";
   const WORD_FILE_ID = "https://drive.google.com/file/d/10GCNeHNHDbnbPYV0x9KXvZIgxAUJQm-h/view?usp=drivesdk";
 
   const excelOpenUrl = `https://drive.google.com/file/d/${EXCEL_FILE_ID}/view?usp=sharing`;
