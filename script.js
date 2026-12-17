@@ -237,12 +237,6 @@ document.addEventListener("DOMContentLoaded", function () {
     setButtonState(excelDownloadBtn, isUnlocked, excelDownloadUrl);
     setButtonState(wordOpenBtn, isUnlocked, wordOpenUrl);
     setButtonState(wordDownloadBtn, isUnlocked, wordDownloadUrl);
-
-    if (statusNote) {
-      statusNote.textContent = isUnlocked
-        ? "Active: Ab aap MS-Excel aur MS-Word dono ke PDF open ya download kar sakte hain."
-        : "Locked: QR payment ke baad upar checkbox tick karein, tab sabhi buttons active honge.";
-    }
   }
 
   updatePdfAccess(false);
