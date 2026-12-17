@@ -90,7 +90,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Yahan apna asli Google Drive view/share link daalein
   const PDF_URL = "https://drive.google.com/file/d/1S4_EHXFzHrXj23AsynKKq1qtGPCf4WJI/view?usp=drivesdk"
-  const PDF_URL = "https://drive.google.com/file/d/10GCNeHNHDbnbPYV0x9KXvZIgxAUJQm-h/view?usp=drivesdk";
+  const PDF_URL = "https://drive.google.com/file/d/10GCNeHNHDbnbPYV0x9KXvZIgxAUJQm-h/view?usp=drivesdk"
 
   
   function updatePdfAccess(isUnlocked) {
