@@ -201,6 +201,4 @@ document.addEventListener("DOMContentLoaded", function () {
         updatePdfAccess(false);
       }
     });
-  });
-
-  
+  });  
